@@ -1,0 +1,68 @@
+PYQs
+Prepare complete Previous Year Questions (PYQ) Notes for Final Exam Revision by following these instructions:
+1.	Remove all MCQs and objective-type questions.
+2.	Remove all numerical questions, including numerical problems asked as long-answer questions, because the values may change in the examination.
+3.	Remove repeated or duplicate questions, even if they appeared in different examination years. Keep each question only once.
+4.	Do not organize questions year-wise. Instead, arrange all questions Topic-wise, following the syllabus.
+5.	Use very easy and simple English. Avoid difficult words, but explain every answer fully with proper definitions, headings, examples, and diagrams wherever needed.
+6.	Include all important and relevant theoretical PYQs from every available year. Do not skip unique questions.
+7.	Provide a complete, accurate, and well-structured answer for every question.
+8.	Write every answer in sufficient detail for a 7-mark question, including:
+o	Proper and complete definitions.
+o	Clear explanations with relevant headings and subheadings.
+o	Important points in an easy-to-understand format.
+o	Suitable examples wherever necessary.
+o	Diagrams or flowcharts wherever relevant.
+o	Advantages, disadvantages, features, applications, or types wherever applicable.
+9.	Use simple, exam-oriented language that is easy to understand, learn, and reproduce in the examination.
+Final Output: Create a properly formatted, editable Microsoft Word (.docx) file with complete notes, clear headings, bold keywords, and a table of contents if needed. Do not provide only a summary or sample.
+
+
+
+
+
+
+
+
+
+# Complete Notes Preparation Instructions
+
+Prepare **complete, detailed, and exam-oriented notes** for final examination preparation by following these instructions:
+
+1. **Syllabus-Based Organization:** Arrange all questions topic-wise and unit-wise, strictly following the provided syllabus.
+
+2. **Simple English:** Use very easy and clear English. Avoid difficult vocabulary. Explain every concept in a way that is easy to understand, learn, and remember.
+
+3. **Complete Topic Coverage:** Include all important topics and their relevant questions and answers. Do not skip any unique question or important concept.
+
+4. **Detailed Answers:** Provide complete, accurate, and well-structured answers suitable for a **7-mark university examination question**.
+
+5. **Answer Structure:** Every answer should include the following wherever applicable:
+   - Proper and complete definitions.
+   - Clear explanations with headings and subheadings.
+   - Important points in an easy-to-understand format.
+   - Relevant examples.
+   - Properly labelled diagrams, block diagrams, or flowcharts.
+   - Features, types, advantages, disadvantages, and applications.
+
+6. **No Loss of Information:** Do not remove important technical details or skip any unique concept while organizing similar questions. Maintain complete syllabus coverage without unnecessary repetition.
+
+7. **Exam-Oriented Presentation:** Write answers in simple, professional, and university-examination-friendly language that students can easily understand, memorize, and reproduce in their examinations.
+
+8. **Diagrams and Visuals:** Include suitable diagrams, flowcharts, tables, and illustrations wherever they help explain a concept. Ensure diagrams are clear and properly labelled.
+
+## Final Output Requirements
+
+Create a **complete, properly formatted, and editable Microsoft Word (.docx) file** containing all the notes.
+
+Formatting requirements:
+- Clear unit-wise and topic-wise headings.
+- Proper question numbering.
+- Bold important keywords and technical terms.
+- Well-organized headings and subheadings.
+- Readable font, spacing, and paragraph alignment.
+- Tables and diagrams wherever required.
+- Table of Contents for easy navigation.
+- Consistent formatting throughout the document.
+
+**Important:** Generate the complete notes for the entire syllabus. Do not provide only a summary, outline, sample answers, or incomplete content. The final document must be detailed, accurate, comprehensive, and ready for university final examination preparation.
